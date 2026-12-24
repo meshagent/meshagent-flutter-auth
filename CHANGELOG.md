@@ -1,3 +1,9 @@
+## [0.63.0]
+- Added typed artifact references, artifact models, artifact listing and mutation APIs, previews, frames, and artifact-scoped file access.
+- Added managed-agent artifact and skills toolkit support plus project, room, agent, and thread resource clients.
+- Added live read-only message views for incrementally consumed agent sessions.
+- Added support for updating your own profile, including private metadata.
+
 ## [0.62.0]
 - Added `roomPoolManager` and `networkAdmin` project roles to the Dart SDK constants, enum, role lists, labels, and relation parsing.
 - Added an `onSubmitted` callback to multi-select autocomplete and subject-selection widgets, allowing consumers to submit after keyboard selection or typed-value validation.
